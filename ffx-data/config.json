@@ -2,7 +2,20 @@
   "logo": null,
   "ffBanner": null,
   "banners": null,
-  "quick": null,
+  "quick": [
+    {
+      "label": "Telegram",
+      "url": ""
+    },
+    {
+      "label": "Join Group",
+      "url": ""
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/@veggiekothastudio?si=pV_Jb1llHkj3Whju"
+    }
+  ],
   "images": null,
   "prod": {
     "lu": {
