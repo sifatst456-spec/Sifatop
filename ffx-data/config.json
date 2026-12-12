@@ -9,7 +9,7 @@
       "packages": [
         {
           "label": "Level Up Package - Level 6",
-          "name": "60X",
+          "name": "Level Up Package - Level 6",
           "price": 43
         },
         {
@@ -28,14 +28,14 @@
           "price": 75
         },
         {
-          "label": "Level Up Package - Level 25",
-          "name": "Level Up Package - Level 25",
-          "price": 75
-        },
-        {
           "label": "Level Up Package - Level 30",
           "name": "Level Up Package - Level 30",
           "price": 105
+        },
+        {
+          "label": "Level Up Package - Level 25",
+          "name": "Level Up Package - Level 25",
+          "price": 75
         },
         {
           "label": "Full Level Up (1270 Diamond)",
