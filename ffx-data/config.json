@@ -19,7 +19,9 @@
       "url": "https://youtube.com/@veggiekothastudio?si=pV_Jb1llHkj3Whju"
     }
   ],
-  "images": null,
+  "images": {
+    "uid": "img-uid-1797673788292.jpg"
+  },
   "prod": {
     "lu": {
       "rules": [
